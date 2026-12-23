@@ -16,4 +16,4 @@
 
 ## Code
 
-- [structure-tensor](structure-tensor/): Structure-tensor analysis for optimal partial stacking of microseismic data (SEG 2016, with F. Andersson).
+- [structure-tensor](structure-tensor/): Structure-tensor analysis for optimal partial stacking of microseismic data (SEG 2016, with F. Andersson). [Runnable version](structure-tensor/deploy/).
