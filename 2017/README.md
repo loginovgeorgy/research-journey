@@ -12,4 +12,4 @@
 ## Code
 
 - [ray-tracing-isotropic](ray-tracing-isotropic/): 2D/3D isotropic ray tracing and travel-time inversion, MATLAB.
-- [geomechanics-postprocessing](geomechanics-postprocessing/): Post-processing of geomechanical fracture-growth simulations into synthetic seismic emission (EAGE 2018). The simulator itself is not part of this code.
+- [geomechanics-postprocessing](geomechanics-postprocessing/): Post-processing of geomechanical fracture-growth simulations into synthetic seismic emission (EAGE 2018). The simulator itself is not part of this code. [Runnable Python version](geomechanics-postprocessing/deploy/) of the moment-tensor inversion.
