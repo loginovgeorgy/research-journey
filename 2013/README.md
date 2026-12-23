@@ -6,7 +6,10 @@
 - Accuracy of hypocentre location in hydraulic-fracturing monitoring
 - Accuracy of polarisation analysis in microseismic monitoring
 
-## Talk
+## Talks
 
-- [MNSK-2013: parallel coherent summation](mnsk-2013/): slides and summary. The source code of that time has not survived.
-- [Location in anisotropic media](anisotropic-location/): summary and synthetic figures.
+- [Parallel implementation and optimization of a microseismic monitoring data processing algorithm](mnsk-2013/) - International Students Scientific Conference (ISSC), Novosibirsk, 2013
+- [Microseismic monitoring: the inverse kinematic problem in anisotropic media](anisotropic-location/) - Seminar on mathematical methods and models, Novosibirsk, 2013
+- [Accuracy of polarization analysis in microseismic monitoring](polarization-accuracy/) - Novosibirsk, 2013
+
+The source code of that time has not survived.

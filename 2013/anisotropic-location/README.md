@@ -2,6 +2,8 @@
 
 G. Loginov (speaker), S. V. Yaskevich, A. A. Duchkov. Conference talk, Novosibirsk, 2013.
 
+[Slides (PPTX, English translation)](slides_EN.pptx). One report page with field data was replaced by a placeholder; window titles in two software screenshots were painted over.
+
 ## Problem
 
 Locating hydraulic-fracturing microseismic events recorded by a borehole array, when the medium
@@ -13,7 +15,7 @@ is transversely isotropic with a vertical symmetry axis (VTI).
 - Inverse kinematic problem for event coordinates and Thomsen parameters, with anisotropic ray tracing.
 - Accuracy of the event azimuth and location estimated on synthetic tests with noisy polarisations.
 
-Only figures from synthetic tests are shown. The ray-tracing code that grew out of this work is in
+The ray-tracing code that grew out of this work is in
 [2015/anisotropic-ray-tracing](../../2015/anisotropic-ray-tracing/).
 
 ## Figures

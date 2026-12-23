@@ -3,7 +3,7 @@
 G. Loginov, N. Dozmorov, A. Khoroshev, A. Kurchanov. Scientific adviser: A. A. Duchkov.
 International Students' Scientific Conference (MNSK), Novosibirsk, 2013.
 
-[Slides (PPTX, in Russian)](MNSK-2013_Loginov_slides.pptx)
+[Slides (PPTX, English translation)](MNSK-2013_Loginov_slides_EN.pptx) | [original in Russian](MNSK-2013_Loginov_slides.pptx)
 
 ## Problem
 

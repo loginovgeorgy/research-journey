@@ -7,6 +7,12 @@
 - Neural network for travel-time approximation (EAGE London 2019)
 - Automatic detection of geoelectric boundaries with CNN (Russian Geology and Geophysics)
 
+## Talks
+
+- [Convolutional neural networks for first-break detection](geoeurasia-first-break/) - GeoEurasia, Moscow, February 2019
+- [Applying convolutional neural networks to real 3D seismic data](geosiberia-first-break/) - GeoSiberia, Novosibirsk, 2019
+- [First-break detection with convolutional neural networks](eage-2019-first-break/) - EAGE Annual Conference, London, 2019
+
 ## Code
 
 - [first-break-picking](first-break-picking/): CNN first-break picking (EAGE London 2019).

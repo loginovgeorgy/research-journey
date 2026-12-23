@@ -5,6 +5,12 @@
 - Joint processing of surface and underground microseismic monitoring data (Journal of Mining Science)
 - Challenges for microseismic monitoring acquisition optimization (IGSC Prague)
 
+## Talks
+
+- [Specifics of processing downhole microseismic monitoring data](downhole-processing-pitfalls/) - SNIIGGiMS conference, Novosibirsk, 2015
+- [Challenges for microseismic monitoring acquisition optimization (poster)](igsc-2015-poster/) - IGSC, 2015
+- [Joint inversion of seismic moment tensors from surface and downhole microseismic data](joint-moment-tensor-inversion/) - Trofimuk conference, Novosibirsk, 2015
+
 ## Code
 
 - [anisotropic-ray-tracing](anisotropic-ray-tracing/): Ray tracing and inversion in layered anisotropic (VTI) media, MATLAB.

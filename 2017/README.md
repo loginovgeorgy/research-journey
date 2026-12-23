@@ -5,6 +5,10 @@
 - Relation between rock failure mechanisms and the seismic moment tensor (GEO-Siberia)
 - MSeisLab Studio registered as software (certificate 2017613574, rights holder IPGG SB RAS; source not included)
 
+## Talks
+
+- [Linking hydraulic fracture growth mechanisms to the effective seismic moment tensor through geomechanical modeling](eage-hw-2017/) - EAGE/KFU Horizontal Wells conference, Kazan, 2017
+
 ## Code
 
 - [ray-tracing-isotropic](ray-tracing-isotropic/): 2D/3D isotropic ray tracing and travel-time inversion, MATLAB.
