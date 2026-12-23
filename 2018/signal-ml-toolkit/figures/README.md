@@ -2,7 +2,7 @@
 
 Plots saved in the notebooks, as they were produced at the time.
 
-## [faults_detection.ipynb](<../faults_detection.ipynb>)
+## [faults_detection.ipynb](<../unsorted/faults_detection.ipynb>)
 
 <img src="faults_detection_01.png" width="480">
 <img src="faults_detection_02.png" width="480">
