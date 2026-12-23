@@ -19,4 +19,4 @@
 - [travel-time-approximation](travel-time-approximation/): Neural-network approximation of travel-time tables (EAGE London 2019). [Figures](travel-time-approximation/figures/). [Runnable version](travel-time-approximation/deploy/).
 - [fault-detection](fault-detection/): CNN fault detection on the public F3 (Netherlands) dataset (EAGE London 2019). [Runnable version](fault-detection/deploy/). [Figures](fault-detection/figures/).
 - [winter-school-autoencoders](winter-school-autoencoders/): Autoencoder experiments on seismic signals. [Figures](winter-school-autoencoders/figures/).
-- [well-log-cnn](well-log-cnn/): CNN detection of geoelectric boundaries in well logs. [Figures](well-log-cnn/figures/).
+- [well-log-cnn](well-log-cnn/): CNN detection of geoelectric boundaries in well logs. [Figures](well-log-cnn/figures/). [Runnable version](well-log-cnn/deploy/).
