@@ -8,7 +8,7 @@ and third-party files are left out, so most scripts will not run end to end.
 
 | Year | Theme | Code |
 |---|---|---|
-| [2013](2013/) | Microseismic monitoring: first results | - |
+| [2013](2013/) | Microseismic monitoring: first results | [talk slides](2013/mnsk-2013/) |
 | [2014](2014/) | Processing software and anisotropic ray tracing | signal-filtering-gui, ray-tracing-eigen-kernels, chirplet-decomposition |
 | [2015](2015/) | Joint surface and downhole monitoring | anisotropic-ray-tracing, anisotropy-studies |
 | [2016](2016/) | Structure tensor and moment tensor resolvability | structure-tensor |
