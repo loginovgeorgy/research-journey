@@ -1,0 +1,1 @@
+mex getProminenceCPP.cpp c_summationCPU.cpp COMPFLAGS="/openmp $COMPFLAGS"

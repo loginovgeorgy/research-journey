@@ -1,0 +1,14 @@
+__pycache__/
+.ipynb_checkpoints/
+*.mat
+*.sgy
+*.segy
+*.npy
+*.h5
+*.hdf5
+*.las
+*.csv
+*.exe
+*.mex*
+*.pdf
+*.zip
