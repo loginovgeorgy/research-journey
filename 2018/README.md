@@ -14,6 +14,6 @@
 ## Code
 
 - [emission-tomography](emission-tomography/): Coherent summation (emission tomography) with a C++ kernel called from MATLAB.
-- [ml-first-steps](ml-first-steps/): First neural networks applied to first-arrival picking (institute ML winter school).
-- [signal-ml-toolkit](signal-ml-toolkit/): Small Keras toolkit for seismic images and signals.
-- [weak-event-detection](weak-event-detection/): CNN detection of weak events in continuous seismic records.
+- [ml-first-steps](ml-first-steps/): First neural networks applied to first-arrival picking (institute ML winter school). [Figures](ml-first-steps/figures/).
+- [signal-ml-toolkit](signal-ml-toolkit/): Small Keras toolkit for seismic images and signals. [Figures](signal-ml-toolkit/figures/).
+- [weak-event-detection](weak-event-detection/): CNN detection of weak events in continuous seismic records. [Figures](weak-event-detection/figures/).

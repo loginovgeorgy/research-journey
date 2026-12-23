@@ -6,7 +6,8 @@ Each year folder lists the published results, the conference talks (in English) 
 the research code of that time. Talks originally given in Russian were translated; hidden backup slides,
 company names and client field names were removed. Some illustrations on the slides come from other
 publications and belong to their authors.
-The code is historical and kept as written: data sets are not included, notebook outputs are removed,
+The code is historical and kept as written: data sets are not included, notebooks keep their figures
+but mostly not their text outputs, plots of non-public field data are left out,
 and third-party files are left out, so most scripts will not run end to end.
 
 | Year | Theme | Talks | Code |
