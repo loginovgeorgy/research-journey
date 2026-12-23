@@ -13,5 +13,5 @@
 
 ## Code
 
-- [anisotropic-ray-tracing](anisotropic-ray-tracing/): Ray tracing and inversion in layered anisotropic (VTI) media, MATLAB.
+- [anisotropic-ray-tracing](anisotropic-ray-tracing/): Ray tracing and inversion in layered anisotropic (VTI) media, MATLAB. [Runnable version](anisotropic-ray-tracing/deploy/).
 - [anisotropy-studies](anisotropy-studies/): Shear-wave splitting studies and wavefield separation.
