@@ -6,10 +6,14 @@ Each year folder lists the published results, the conference talks (in English) 
 the research code of that time. Talks originally given in Russian were translated; hidden backup slides,
 company names and client field names were removed. Some illustrations on the slides come from other
 publications and belong to their authors.
-The code is historical and kept as written: data sets are not included, notebooks keep their figures
-but mostly not their text outputs, plots of non-public field data are left out,
-and third-party files are left out, so most scripts will not run end to end. Folders named `deploy/`
-are later rewrites that do run.
+Each code topic has two parts:
+
+- `unsorted/` - the code of that time, kept as written. Data sets and third-party files are not
+  included, notebooks keep their figures but mostly not their text outputs, and plots of non-public
+  field data are left out, so most of these scripts will not run end to end.
+- `deploy/` - a rewrite made in 2026 that does run, with tests and a README. It uses synthetic data
+  unless it says otherwise, so its numbers are not those of the publications; each README states
+  what differs.
 
 | Year | Theme | Talks | Code |
 |---|---|---|---|
