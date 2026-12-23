@@ -15,6 +15,6 @@
 
 ## Code
 
-- [signal-filtering-gui](signal-filtering-gui/): MATLAB GUI for synthetic wavelets and interactive band-pass filtering (BSc-era prototype).
+- [signal-filtering-gui](signal-filtering-gui/): MATLAB GUI for synthetic wavelets and interactive band-pass filtering (BSc-era prototype). [Runnable version](signal-filtering-gui/deploy/).
 - [ray-tracing-eigen-kernels](ray-tracing-eigen-kernels/): C++ eigen-solver kernels (Intel IPP / MKL) used to speed up anisotropic ray tracing (SEG Denver 2014). [Runnable version](ray-tracing-eigen-kernels/deploy/).
-- [chirplet-decomposition](chirplet-decomposition/): Chirplet decomposition of seismic signals.
+- [chirplet-decomposition](chirplet-decomposition/): Chirplet decomposition of seismic signals. [Runnable version](chirplet-decomposition/deploy/).
