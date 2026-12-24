@@ -15,3 +15,7 @@
 
 - [anisotropic-ray-tracing](anisotropic-ray-tracing/): Ray tracing and inversion in layered anisotropic (VTI) media, MATLAB. [Runnable version](anisotropic-ray-tracing/deploy/).
 - [anisotropy-studies](anisotropy-studies/): Velocities and polarizations in VTI media, and wavefield separation. [Runnable version](anisotropy-studies/deploy/).
+
+## Field camp
+
+- [In Pursuit of the Scythians: SEG field camp in Altai](field-camp-altai/) - geophysics on archaeological sites, final report

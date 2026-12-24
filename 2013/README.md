@@ -13,3 +13,7 @@
 - [Accuracy of polarization analysis in microseismic monitoring](polarization-accuracy/) - Novosibirsk, 2013
 
 The source code of that time has not survived.
+
+## Field camp
+
+- [Geophysical field camp in the Shira region, Khakassia](field-camp-shira/) - report of the NSU SEG student chapter

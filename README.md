@@ -4,6 +4,8 @@ Georgy N. Loginov: from microseismic monitoring to industrial machine learning.
 
 [Full list of publications](PUBLICATIONS.md).
 
+Student field camps: [Khakassia, 2013](2013/field-camp-shira/) and [Altai, 2015](2015/field-camp-altai/).
+
 Each year folder lists the published results, the conference talks (in English) and, where it can be shared,
 the research code of that time. Talks originally given in Russian were translated; hidden backup slides,
 company names and client field names were removed. Some illustrations on the slides come from other
