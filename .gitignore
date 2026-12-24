@@ -13,3 +13,4 @@ __pycache__/
 *.pdf
 *.zip
 !20??/*/slides.pdf
+!20??/field-camp-*/report.pdf
