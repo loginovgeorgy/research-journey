@@ -3,7 +3,7 @@
 ## Results
 
 - First-break detection for real seismic data with CNN (EAGE London 2019): 4.5M traces, error within 3 samples for 95% of picks
-- Comparison of CNNs for fault detection (EAGE London 2019, F3 cube): best model has F1 0.68 on the fault class, Jaccard 0.94
+- Comparison of CNNs for fault detection (EAGE London 2019, F3 cube; A. Lapteva first author): F1 0.68 on the fault class for the model preferred visually, 0.75 for the highest-scoring one
 - Neural network for travel-time approximation (EAGE London 2019)
 - Automatic detection of geoelectric boundaries with CNN (Russian Geology and Geophysics)
 

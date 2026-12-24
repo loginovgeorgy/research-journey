@@ -6,3 +6,5 @@
 - Convolutional neural network application for first-break picking (Geophysical Prospecting)
 
 Open-source solver by the first author S. Grubas: https://github.com/sgrubas/NES
+
+References: [publications](../PUBLICATIONS.md).

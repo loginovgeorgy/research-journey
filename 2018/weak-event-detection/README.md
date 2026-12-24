@@ -7,3 +7,7 @@ with a detector for local seismological networks (Dergach et al., Geomodel 2021)
 - [deploy/](deploy/) - runnable Python version with tests and results
 - [unsorted/](unsorted/) - the original notebooks and code
 - [figures/](figures/) - pictures from those notebooks
+
+## Related publications
+
+- P. Dergach, G. Loginov, S. Yaskevich, N. Ulianov, E. Pyataev. Neural network-based detection of signals from weak earthquakes for local seismological networks. Geomodel, 2021.

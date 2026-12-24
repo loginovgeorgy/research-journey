@@ -1,4 +1,4 @@
-# 2026: Vision Transformers in production
+# 2026: Vision Transformers in the interpretation workflow
 
 ## Results
 

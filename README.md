@@ -2,6 +2,8 @@
 
 Georgy N. Loginov: from microseismic monitoring to industrial machine learning.
 
+[Full list of publications](PUBLICATIONS.md).
+
 Each year folder lists the published results, the conference talks (in English) and, where it can be shared,
 the research code of that time. Talks originally given in Russian were translated; hidden backup slides,
 company names and client field names were removed. Some illustrations on the slides come from other
@@ -14,6 +16,23 @@ Each code topic has two parts:
 - `deploy/` - a rewrite made in 2026 that does run, with tests and a README. It uses synthetic data
   unless it says otherwise, so its numbers are not those of the publications; each README states
   what differs.
+
+## Where to start
+
+Four of the runnable rewrites (synthetic data):
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="2019/first-break-picking/deploy/"><b>First-break picking (2019)</b><br><img src="2019/first-break-picking/deploy/results/gathers.png" alt="First-break picking (2019)"></a><br>A convolutional network against two classic pickers, checked through statics and a stack.</td>
+<td width="50%" valign="top"><a href="2019/fault-detection/deploy/"><b>Fault detection (2019)</b><br><img src="2019/fault-detection/deploy/results/comparison_examples.png" alt="Fault detection (2019)"></a><br>Several networks compared on faulted sections, and how far to trust each metric.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="2019/travel-time-approximation/deploy/"><b>Travel-time approximation (2019)</b><br><img src="2019/travel-time-approximation/deploy/results/approximation.png" alt="Travel-time approximation (2019)"></a><br>Small networks in place of large travel-time tables.</td>
+<td width="50%" valign="top"><a href="2017/geomechanics-postprocessing/deploy/"><b>Seismic emission of fracturing (2017)</b><br><img src="2017/geomechanics-postprocessing/deploy/results/scenarios.png" alt="Seismic emission of fracturing (2017)"></a><br>Moment-tensor inversion for different fracture-growth mechanisms.</td>
+</tr>
+</table>
+
+## Years
 
 | Year | Theme | Talks | Code |
 |---|---|---|---|
@@ -29,4 +48,4 @@ Each code topic has two parts:
 | [2022](2022/) | Neural Eikonal Solver | - | - |
 | [2024](2024/) | Industrial-scale interpretation | - | - |
 | [2025](2025/) | Scaling up | - | - |
-| [2026](2026/) | Vision Transformers in production | - | - |
+| [2026](2026/) | Vision Transformers in the interpretation workflow | - | - |

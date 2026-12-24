@@ -7,3 +7,8 @@ to build the starting model for resistivity inversion (Loginov and Petrov,
 - [deploy/](deploy/) - runnable Python version with tests and results
 - [unsorted/](unsorted/) - the original notebooks
 - [figures/](figures/) - pictures from those notebooks
+
+## Related publications
+
+- G. Loginov, A. Petrov. Automatic detection of geoelectric boundaries from lateral-logging sounding data with a deep convolutional neural network. Russian Geology and Geophysics, 2019.
+- K. Danilovskiy, G. Loginov, O. Nechaev. Automatic detection of geoelectric boundaries on resistivity images with 3D numerical modelling and a convolutional network. Saint Petersburg, 2020.
