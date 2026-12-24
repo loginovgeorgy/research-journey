@@ -24,7 +24,7 @@ Four of the runnable rewrites (synthetic data):
 <table>
 <tr>
 <td width="50%" valign="top"><a href="2019/first-break-picking/deploy/"><b>First-break picking (2019)</b><br><img src="2019/first-break-picking/deploy/results/gathers.png" alt="First-break picking (2019)"></a><br>A convolutional network against two classic pickers, checked through statics and a stack.</td>
-<td width="50%" valign="top"><a href="2019/fault-detection/deploy/"><b>Fault detection (2019)</b><br><img src="2019/fault-detection/deploy/results/comparison_examples.png" alt="Fault detection (2019)"></a><br>Several networks compared on faulted sections, and how far to trust each metric.</td>
+<td width="50%" valign="top"><a href="2019/fault-detection/deploy/"><b>Fault detection (2019)</b><br><img src="2019/fault-detection/deploy/results/pr_and_f1_ssim.png" alt="Fault detection (2019)"></a><br>Several networks compared on faulted sections, and how far to trust each metric.</td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="2019/travel-time-approximation/deploy/"><b>Travel-time approximation (2019)</b><br><img src="2019/travel-time-approximation/deploy/results/approximation.png" alt="Travel-time approximation (2019)"></a><br>Small networks in place of large travel-time tables.</td>
